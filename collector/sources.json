@@ -1,0 +1,394 @@
+{
+  "rss": [
+    {
+      "name": "Databricks",
+      "url": "https://www.databricks.com/feed",
+      "category": "eng"
+    },
+    {
+      "name": "Snowflake",
+      "url": "https://www.snowflake.com/feed/",
+      "category": "eng"
+    },
+    {
+      "name": "AWS Big Data",
+      "url": "https://aws.amazon.com/blogs/big-data/feed/",
+      "category": "eng"
+    },
+    {
+      "name": "Google Cloud Data Analytics",
+      "url": "https://cloudblog.withgoogle.com/products/data-analytics/rss/",
+      "category": "eng"
+    },
+    {
+      "name": "Confluent",
+      "url": "https://www.confluent.io/rss.xml",
+      "category": "eng",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Apache Airflow",
+      "url": "https://airflow.apache.org/blog/index.xml",
+      "category": "eng",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Data Engineering Weekly",
+      "url": "https://www.dataengineeringweekly.com/feed",
+      "category": "eng",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Seattle Data Guy",
+      "url": "https://seattledataguy.substack.com/feed",
+      "category": "eng",
+      "max_age_hours": 168
+    },
+    {
+      "name": "The New Stack Data",
+      "url": "https://thenewstack.io/data/feed/",
+      "category": "eng"
+    },
+    {
+      "name": "InfoQ Data",
+      "url": "https://feed.infoq.com/ai-ml-data-eng/",
+      "category": "eng",
+      "keywords": [
+        "data",
+        "analytics",
+        "sql",
+        "warehouse",
+        "lakehouse",
+        "database",
+        "etl",
+        "pipeline",
+        "spark",
+        "kafka",
+        "iceberg",
+        "bi ",
+        "dashboard",
+        "governance"
+      ]
+    },
+    {
+      "name": "PostgreSQL News",
+      "url": "https://www.postgresql.org/news.rss",
+      "category": "db",
+      "max_age_hours": 168,
+      "exclude": [
+        "cfp",
+        "pgconf",
+        "pgday",
+        "pg day",
+        "developer day",
+        "conference",
+        "call for",
+        "meetup"
+      ]
+    },
+    {
+      "name": "DuckDB",
+      "url": "https://duckdb.org/feed.xml",
+      "category": "db",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Microsoft SQL Server Blog",
+      "url": "https://www.microsoft.com/en-us/sql-server/blog/feed/",
+      "category": "db",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Power BI Blog",
+      "url": "https://powerbi.microsoft.com/en-us/blog/feed/",
+      "category": "bi",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Microsoft Fabric Blog",
+      "url": "https://blog.fabric.microsoft.com/en-us/blog/feed/",
+      "category": "bi"
+    },
+    {
+      "name": "SQLBI",
+      "url": "https://www.sqlbi.com/feed/",
+      "category": "bi",
+      "max_age_hours": 168,
+      "exclude": [
+        "pre-order",
+        "courses 20"
+      ]
+    },
+    {
+      "name": "Chris Webb's BI Blog",
+      "url": "https://blog.crossjoin.co.uk/feed/",
+      "category": "bi",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Data Mozart",
+      "url": "https://data-mozart.com/feed/",
+      "category": "bi",
+      "max_age_hours": 168
+    },
+    {
+      "name": "SAP Community",
+      "url": "https://community.sap.com/khhcw49343/rss/board?board.id=technology-blog-sap",
+      "category": "bi",
+      "keywords": [
+        "datasphere",
+        "analytics cloud",
+        "businessobjects",
+        "business objects",
+        "business data cloud",
+        "bw/4",
+        "bw bridge",
+        "dashboard",
+        "data product",
+        "data sharing",
+        "web intelligence"
+      ]
+    },
+    {
+      "name": "SAP News",
+      "url": "https://news.sap.com/feed/",
+      "category": "bi",
+      "keywords": [
+        "analytics",
+        "datasphere",
+        "businessobjects",
+        "business data cloud"
+      ]
+    },
+    {
+      "name": "Google News: SAP Analytics",
+      "url": "https://news.google.com/rss/search?q=%22SAP%20Analytics%20Cloud%22%20OR%20%22SAP%20Datasphere%22%20OR%20%22SAP%20Business%20Data%20Cloud%22%20OR%20%22SAP%20BusinessObjects%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "category": "bi",
+      "max_age_hours": 168,
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "Google News: Data Governance",
+      "url": "https://news.google.com/rss/search?q=%22data%20governance%22%20OR%20%22data%20quality%22%20OR%20%22data%20catalog%22%20OR%20%22metadata%20management%22%20OR%20%22data%20lineage%22%20-%22market%20size%22%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "category": "gov",
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "Google News: Data Regulation",
+      "url": "https://news.google.com/rss/search?q=%28%22data%20protection%22%20OR%20%22data%20privacy%22%20OR%20%22data%20localisation%22%20OR%20%22data%20localization%22%20OR%20%22data%20breach%22%29%20%28bank%20OR%20banking%20OR%20%22central%20bank%22%20OR%20regulator%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "category": "gov",
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "Google News: AI for Data",
+      "url": "https://news.google.com/rss/search?q=%28%22text-to-SQL%22%20OR%20%22data%20agent%22%20OR%20%22data%20agents%22%20OR%20%22AI%20agents%22%20OR%20copilot%29%20%28%22data%20engineering%22%20OR%20%22data%20analytics%22%20OR%20%22business%20intelligence%22%20OR%20%22data%20warehouse%22%20OR%20%22semantic%20layer%22%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "category": "ai",
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "Google News: Data Platforms",
+      "url": "https://news.google.com/rss/search?q=%22data%20warehouse%22%20OR%20lakehouse%20OR%20%22data%20engineering%22%20OR%20%22Apache%20Iceberg%22%20-ETF%20-fund%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "category": "eng",
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "Finextra",
+      "url": "https://www.finextra.com/rss/headlines.aspx",
+      "category": "banking",
+      "keywords": [
+        "data",
+        "analytics",
+        " ai ",
+        "ai-",
+        "artificial intelligence",
+        "breach",
+        "cloud"
+      ]
+    },
+    {
+      "name": "Google News: Banking Data",
+      "url": "https://news.google.com/rss/search?q=%28%22data%20governance%22%20OR%20%22data%20management%22%20OR%20%22data%20analytics%22%20OR%20%22data%20strategy%22%20OR%20%22BCBS%20239%22%20OR%20%22chief%20data%20officer%22%29%20%28bank%20OR%20banking%29%20when%3A2d&hl=en-US&gl=US&ceid=US:en",
+      "category": "banking",
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "أخبار: البيانات في البنوك",
+      "url": "https://news.google.com/rss/search?q=%28%22%D8%AD%D9%88%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%AA%D8%AD%D9%84%D9%8A%D9%84%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%AA%D8%AD%D9%84%D9%8A%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B6%D8%AE%D9%85%D8%A9%22%20OR%20%22%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%29%20%28%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83%20OR%20%D8%A7%D9%84%D8%A8%D9%86%D9%83%20OR%20%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81%20OR%20%D8%B3%D8%A7%D9%85%D8%A7%29%20-%D8%B3%D8%B9%D8%B1%20-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9%20-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1%20-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%20-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87%20when%3A7d&hl=ar&gl=SA&ceid=SA:ar",
+      "category": "banking",
+      "max_age_hours": 168
+    },
+    {
+      "name": "Google News: Saudi Data",
+      "url": "https://news.google.com/rss/search?q=Saudi%20%28SDAIA%20OR%20NDMO%20OR%20PDPL%20OR%20%22data%20governance%22%20OR%20%22personal%20data%20protection%22%20OR%20%22open%20data%22%20OR%20%22data%20strategy%22%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "category": "saudi",
+      "max_age_hours": 168,
+      "exclude": [
+        "market size",
+        "top 10",
+        "top 7",
+        "top 5",
+        "ipo ",
+        "earnings",
+        " etf",
+        "stock",
+        "shares",
+        "price target",
+        "black friday",
+        "webinar recap"
+      ]
+    },
+    {
+      "name": "أخبار: البيانات في السعودية",
+      "url": "https://news.google.com/rss/search?q=%28%D8%B3%D8%AF%D8%A7%D9%8A%D8%A7%20OR%20%22%D8%AD%D9%88%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9%22%20OR%20%22%D8%AA%D8%B5%D9%86%D9%8A%D9%81%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%20OR%20%22%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9%22%20OR%20%22%D9%85%D9%83%D8%AA%D8%A8%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%22%29%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%20-%D9%83%D8%B1%D8%A9%20-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%20-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9%20when%3A7d&hl=ar&gl=SA&ceid=SA:ar",
+      "category": "saudi",
+      "max_age_hours": 168
+    }
+  ],
+  "hackernews": {
+    "min_points": 60,
+    "keywords": [
+      "Postgres",
+      "SQL",
+      "database",
+      "data engineering",
+      "data warehouse",
+      "lakehouse",
+      "Iceberg",
+      "DuckDB",
+      "dbt ",
+      "Spark",
+      "Kafka",
+      "ETL",
+      "Parquet",
+      "Snowflake",
+      "Databricks",
+      "ClickHouse",
+      "Power BI",
+      "data pipeline",
+      "Airflow",
+      "Oracle",
+      "analytics",
+      "data quality"
+    ]
+  },
+  "github": {
+    "topics": [
+      "data-engineering",
+      "etl",
+      "dbt",
+      "data-quality",
+      "lakehouse",
+      "data-pipeline",
+      "text-to-sql",
+      "duckdb",
+      "apache-iceberg",
+      "business-intelligence"
+    ],
+    "days": 45,
+    "min_stars": 200,
+    "per_topic": 5
+  },
+  "limits": {
+    "pre": {
+      "eng": 18,
+      "db": 8,
+      "bi": 12,
+      "gov": 8,
+      "ai": 8,
+      "banking": 8,
+      "saudi": 8,
+      "github": 5
+    },
+    "final": {
+      "engineering": 6,
+      "architecture": 5,
+      "databases": 5,
+      "bi": 6,
+      "governance": 5,
+      "ai": 5,
+      "learn": 5,
+      "banking": 5,
+      "saudi": 5
+    },
+    "min_relevance": 3,
+    "max_age_hours": 48
+  }
+}
