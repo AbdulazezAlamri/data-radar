@@ -43,7 +43,9 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python collector/collect.py ${{ inputs.backfill && '--backfill' || '' }}
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] || { echo "ANTHROPIC_API_KEY secret is missing"; exit 1; }
+          python collector/collect.py ${{ inputs.backfill && '--backfill' || '' }}
       - name: Commit data
         if: steps.guard.outputs.skip != 'true'
         run: |
